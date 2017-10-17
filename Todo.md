@@ -1,5 +1,5 @@
 # Todo
-**this page is for official features. if this game ever becomes popular enough to get feature suggestions, those can be made here (link needed)**  
+**this page is for official features. if this game ever becomes popular enough to get feature suggestions, those can be made [here](https://github.com/fortraan/tiles/wiki/Suggestions)**  
   
 - [ ] Snapping
     - [x] Snap together
