@@ -1,4 +1,5 @@
 With beta-0.5 came the ability to add and/or remove tiles through a JSON input.  
+The tile array editor can be toggled by pressing `w`.    
   
 This is an empty tile array:  
 ```javascript
