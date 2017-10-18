@@ -17,3 +17,4 @@
     - [ ] Choose random text from list
     - [x] Array-initialized text
     - [ ] "Dealing"
+- [ ] IF THOU ARE A PROGRAMMER, THOU MUST ALWAYS COMMENT THY CODE
