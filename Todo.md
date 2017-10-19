@@ -1,12 +1,12 @@
 # Todo
 **this page is for official features. if this game ever becomes popular enough to get feature suggestions, those can be made [here](https://github.com/fortraan/tiles/wiki/Suggestions)**  
   
-- [ ] Snapping
+- [x] Snapping
     - [x] Snap together
-    - [ ] Snap apart
+    - [x] Snap apart
 - [ ] Dragging
     - [x] Individual drag
-    - [ ] Snapped drag
+    - [x] Snapped drag
     - [ ] Drag from box shadow
 - [ ] GUI
     - [ ] Highlight on mouse over box shadow
@@ -17,4 +17,5 @@
     - [ ] Choose random text from list
     - [x] Array-initialized text
     - [ ] "Dealing"
+    - [x] User can edit tiles
 - [ ] IF THOU ARE A PROGRAMMER, THOU MUST ALWAYS COMMENT THY CODE
